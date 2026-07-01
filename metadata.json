@@ -1,0 +1,6 @@
+{
+  "name": "Telegram Mining Reward Bot",
+  "description": "A professional and secure Telegram Mining Reward Bot with a responsive Web Simulator and an Admin Dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
